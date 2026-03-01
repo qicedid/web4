@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мир фотографии | Контакты</title>
+    <style>
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 16px;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #34495e;
+            padding: 10px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        main {
+            background-color: #f9f9f9;
+            font-size: 18px;
+            min-height: 70vh;
+            padding: 30px 20px;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        li {
+            display: inline-block;
+            width: 120px;
+            margin: 0 5px;
+        }
+
+        h1 {
+            text-align: center;
+            font-family: 'Georgia', 'Times New Roman', serif;
+            color: #e74c3c;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        p {
+            line-height: 1.8;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            text-align: center;
+        }
+
+        nav li a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+            display: block;
+        }
+
+        nav li a:hover {
+            background-color: #e74c3c;
+        }
+
+        .contact-info {
+            max-width: 600px;
+            margin: 40px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .contact-info p {
+            border-bottom: 1px solid #eee;
+            padding-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        .contact-info strong {
+            color: #e74c3c;
+            min-width: 120px;
+            display: inline-block;
+        }
+
+        .map-placeholder {
+            background: #ecf0f1;
+            height: 300px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #7f8c8d;
+            font-size: 1.2em;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 768px) {
+            li {
+                width: 100%;
+                margin: 5px 0;
+            }
+            
+            nav li {
+                display: block;
+                width: 100%;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            main {
+                font-size: 16px;
+                padding: 20px 10px;
+            }
+            
+            .contact-info strong {
+                display: block;
+                margin-bottom: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Мир фотографии</h1>
+        <p>Свяжитесь с нами</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="contact.html">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Как нас найти</h1>
+        
+        <div class="contact-info">
+            <p><strong>Телефон:</strong> +7 (999) 123-45-67</p>
+            <p><strong>Email:</strong> info@mirfoto.ru</p>
+            <p><strong>Адрес:</strong> г. Москва, ул. Фотографов, д. 15</p>
+            <p><strong>Часы работы:</strong> Пн-Пт: 10:00 - 20:00, Сб: 12:00 - 18:00</p>
+            <p><strong>ВКонтакте:</strong> @mirfoto_studio</p>
+            <p><strong>Instagram:</strong> @mirfoto</p>
+        </div>
+
+        <p>Мы всегда рады новым знакомствам и интересным проектам. Если у вас есть вопросы или вы хотите записаться на фотосессию - звоните или пишите нам любым удобным способом. Мы ответим в самое ближайшее время.</p>
+        
+        <p>Также вы можете приехать к нам в студию лично - мы находимся в центре города с удобной транспортной доступностью. У нас есть собственная парковка для клиентов и уютная зона ожидания.</p>
+
+        <div class="map-placeholder">
+            Здесь будет карта проезда (интерактивная карта)
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Мир фотографии. Все права защищены.</p>
+        <p>Создано с любовью к искусству фотографии</p>
+    </footer>
+</body>
+</html>
